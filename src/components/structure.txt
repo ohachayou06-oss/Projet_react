@@ -1,0 +1,26 @@
+src/
+│
+├── assets/
+│   ├── logo.png
+│   └── images/
+│
+├── components/
+│   ├── Navbar.jsx
+│   ├── Footer.jsx
+│   ├── Hero.jsx
+│   ├── ClubInfo.jsx
+│   ├── MembersList.jsx
+│   ├── EventCard.jsx
+│   ├── EventsList.jsx
+│   └── JoinClubButton.jsx
+│
+├── data/
+│   ├── members.js
+│   └── events.js
+│
+├── pages/
+│   └── Home.jsx
+│
+├── App.jsx
+├── main.jsx
+└── App.css
