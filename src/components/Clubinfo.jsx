@@ -1,8 +1,9 @@
 function Clubinfo() {
     return(
-            <section className="container py-5" id="info">
+            <section className="container py-5  " id="info">
+                <br /><br /><br />
 
-                <h2 className="text-center mb-5">
+                <h2 className="text-center mb-5 ">
                     À propos du club
                 </h2>
 
@@ -11,9 +12,9 @@ function Clubinfo() {
                     <div className="col-md-4">
                     <div className="card h-100 shadow-sm">
                         <div className="card-body">
-                        <h4>📌 Qui sommes-nous ?</h4>
+                        <h4>Qui sommes-nous ?</h4><br /><br />
                         <p>
-                            Le Club Informatique est un espace
+                            Le Club CRIOT est un espace
                             dédié aux étudiants passionnés par
                             la programmation, les technologies
                             et l'innovation.
@@ -25,7 +26,7 @@ function Clubinfo() {
                     <div className="col-md-4">
                     <div className="card h-100 shadow-sm">
                         <div className="card-body">
-                        <h4>🎯 Notre objectif</h4>
+                        <h4>Notre objectif</h4><br /><br />
                         <p>
                             Développer les compétences techniques
                             des étudiants à travers des ateliers,
@@ -38,11 +39,11 @@ function Clubinfo() {
                     <div className="col-md-4">
                     <div className="card h-100 shadow-sm">
                         <div className="card-body">
-                        <h4>🚀 Nos activités</h4>
+                        <h4>Nos activités</h4><br /><br />
 
                         <ul>
                             <li>Hackathons</li>
-                            <li>Ateliers React</li>
+                            <li>Ateliers Arduino</li>
                             <li>Conférences</li>
                             <li>Compétitions</li>
                         </ul>

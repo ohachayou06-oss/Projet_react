@@ -7,11 +7,11 @@ import Footer from "./components/Footer";
 function App() {
   return (
     <>
-      <Navbar/>
-      <Hero/>
-      <Clubinfo/>
+      <Navbar/> 
+      <Hero/><br /><br /><br /><br />
+      <Clubinfo/><br /><br /><br /><br /><br />
+      <Events/><br /><br /><br /><br />
       <Members/>
-      <Events/>
       <Footer/>
     </>
   )
